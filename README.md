@@ -1,4 +1,4 @@
-<h1><img src="profile-banner.svg" alt="Shanmukh Vutikuri" width="1120"></h1>
+<h1><img src="profile-cover.svg" alt="Shanmukh Vutikuri" width="1120"></h1>
 
 **Backend engineering, applied AI, and data tools** · Hyderabad, India
 
