@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 128" width="880" height="128">
+  <title>How Context-Ly builds a review prompt</title>
+  <desc>Start with a Git diff, trace dependencies, and bundle the relevant files into a review prompt.</desc>
+  <defs>
+    <pattern id="ticks" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M7 8h2m-1-1v2" stroke="#6d5745" stroke-opacity=".19" stroke-width=".8"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="879" height="127" rx="11" fill="#f4ecdd" stroke="#ae9782"/>
+  <rect x="1" y="1" width="878" height="126" rx="10" fill="url(#ticks)"/>
+  <path d="M96 64H784" stroke="#9a472b" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <g font-family="system-ui, sans-serif" font-weight="680" font-size="25">
+    <rect x="24" y="39" width="177" height="50" rx="6" fill="#f4ecdd" stroke="#947a67"/>
+    <text x="112.5" y="72" text-anchor="middle" fill="#32251d">Git diff</text>
+    <rect x="292" y="39" width="269" height="50" rx="6" fill="#f4ecdd" stroke="#947a67"/>
+    <text x="426.5" y="72" text-anchor="middle" fill="#32251d">Trace dependencies</text>
+    <rect x="650" y="39" width="205" height="50" rx="6" fill="#90381f"/>
+    <text x="752.5" y="72" text-anchor="middle" fill="#fff4e2">Review prompt</text>
+  </g>
+  <g fill="none" stroke="#90381f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m260 59 5 5-5 5m358-10 5 5-5 5"/>
+  </g>
+</svg>

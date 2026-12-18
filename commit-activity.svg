@@ -4,12 +4,12 @@
   <desc>47 commits across 8 public repositories. GetReport 15, Windocean Clean 9, A FILM BY 8, BMS-Bot 6, Jarvis 4</desc>
   <defs>
     <linearGradient id="card" x2="1" y2="1">
-      <stop stop-color="#121726"/>
-      <stop offset="1" stop-color="#211A32"/>
+      <stop stop-color="#f5ecdd"/>
+      <stop offset="1" stop-color="#eee2d1"/>
     </linearGradient>
     <linearGradient id="bar-fill">
-      <stop stop-color="#78BEDF"/>
-      <stop offset="1" stop-color="#BB9CF4"/>
+      <stop stop-color="#9b3e24"/>
+      <stop offset="1" stop-color="#b95a37"/>
     </linearGradient>
   </defs>
   <style>
@@ -25,34 +25,34 @@
       to { transform: scaleX(1); opacity: 1; }
     }
   </style>
-  <rect x=".5" y=".5" width="679" height="266" rx="14" fill="url(#card)" stroke="#656481"/>
+  <rect x=".5" y=".5" width="679" height="266" rx="14" fill="url(#card)" stroke="#ae9782"/>
   <g font-family="system-ui, sans-serif">
-    <text x="26" y="34" font-size="21" font-weight="650" fill="#F4F5FF">Commits in the last 30 days</text>
-    <text x="654" y="34" font-size="16" text-anchor="end" fill="#C4C8E1">Nov 19 – Dec 18, 2026</text>
-    <text x="26" y="62" font-size="17" fill="#DEE2F4">47 commits across 8 public repositories</text>
+    <text x="26" y="34" font-size="21" font-weight="650" fill="#2d2019">Commits in the last 30 days</text>
+    <text x="654" y="34" font-size="16" text-anchor="end" fill="#594436">Nov 19 – Dec 18, 2026</text>
+    <text x="26" y="62" font-size="17" fill="#473327">47 commits across 8 public repositories</text>
   </g>
-  <path d="M26 75H654" stroke="#434661"/>
-  <g font-family="system-ui, sans-serif" font-size="18" fill="#DEE2F4">
+  <path d="M26 75H654" stroke="#c8b19d"/>
+  <g font-family="system-ui, sans-serif" font-size="18" fill="#473327">
     <text x="26" y="103">GetReport</text>
-    <rect x="255" y="91" width="338" height="13" rx="6.5" fill="#30354F"/>
+    <rect x="255" y="91" width="338" height="13" rx="6.5" fill="#e3d4c4"/>
     <rect class="bar" x="255" y="91" width="338" height="13" rx="6.5" fill="url(#bar-fill)"/>
     <text x="654" y="103" text-anchor="end">15</text>
     <text x="26" y="132">Windocean Clean</text>
-    <rect x="255" y="120" width="338" height="13" rx="6.5" fill="#30354F"/>
+    <rect x="255" y="120" width="338" height="13" rx="6.5" fill="#e3d4c4"/>
     <rect class="bar" x="255" y="120" width="203" height="13" rx="6.5" fill="url(#bar-fill)"/>
     <text x="654" y="132" text-anchor="end">9</text>
     <text x="26" y="161">A FILM BY</text>
-    <rect x="255" y="149" width="338" height="13" rx="6.5" fill="#30354F"/>
+    <rect x="255" y="149" width="338" height="13" rx="6.5" fill="#e3d4c4"/>
     <rect class="bar" x="255" y="149" width="180" height="13" rx="6.5" fill="url(#bar-fill)"/>
     <text x="654" y="161" text-anchor="end">8</text>
     <text x="26" y="190">BMS-Bot</text>
-    <rect x="255" y="178" width="338" height="13" rx="6.5" fill="#30354F"/>
+    <rect x="255" y="178" width="338" height="13" rx="6.5" fill="#e3d4c4"/>
     <rect class="bar" x="255" y="178" width="135" height="13" rx="6.5" fill="url(#bar-fill)"/>
     <text x="654" y="190" text-anchor="end">6</text>
     <text x="26" y="219">Jarvis</text>
-    <rect x="255" y="207" width="338" height="13" rx="6.5" fill="#30354F"/>
+    <rect x="255" y="207" width="338" height="13" rx="6.5" fill="#e3d4c4"/>
     <rect class="bar" x="255" y="207" width="90" height="13" rx="6.5" fill="url(#bar-fill)"/>
     <text x="654" y="219" text-anchor="end">4</text>
-    <text x="26" y="252" font-size="16" fill="#C4C8E1">Showing the 5 most active repositories.</text>
+    <text x="26" y="252" font-size="16" fill="#594436">Showing the 5 most active repositories.</text>
   </g>
 </svg>

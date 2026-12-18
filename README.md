@@ -1,85 +1,79 @@
-![Circuit traces in blue and violet](profile-banner.svg)
+<h1><img src="profile-banner.svg" alt="Shanmukh Vutikuri" width="1120"></h1>
 
-# Shanmukh Vutikuri
+**Backend engineering, applied AI, and data tools** · Hyderabad, India
 
-**Developer tools, data systems, and applied AI** · Hyderabad, India
+I build tools for work that starts messy. A codebase needs context, a spreadsheet needs an audit, or a draft needs a place to evolve. I’m open to full-time backend, applied AI, and data engineering roles.
 
-I build software that helps developers understand codebases, helps analysts catch problems in their data, and gives desktop users control over their files and drafts. My background is in electronics and communication engineering, and I’ve worked in both cloud engineering and data analytics.
+[Portfolio](https://shanmukhworld.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/shanmukha-vutikuri/) · [Email](mailto:vutikurishanmukh17@gmail.com) · [Build log](#build-log)
 
-I’m open to full-time roles in backend engineering, applied AI, and data engineering.
+## Project spotlight
 
-[Portfolio](https://shanmukhworld.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/shanmukha-vutikuri/) · [Email](mailto:vutikurishanmukh17@gmail.com) · [GitHub activity](#github-activity)
+### Context-Ly · Give a code review the right context
 
-## Featured projects
+A local Python CLI for preparing repository context for AI coding assistants. Start with a Git diff, trace the affected code, and gather the relevant source, tests, and team conventions into a review prompt.
 
-### Context-Ly · Repository context for AI coding assistants
+![Context-Ly flow. Start with a Git diff, trace dependencies, and build a review prompt.](contextly-flow.svg)
 
-A Python CLI that maps a repository and assembles the relevant source files, tests, and team conventions into a prompt. Its focused mode uses a Git diff and symbol-level dependency tracing to package the context for a specific change. Repository analysis and prompt generation run locally.
-
-[Source & quickstart](https://github.com/vutikurishanmukha9/Contextly) · [PyPI package](https://pypi.org/project/contextly/)
-
-### GetReport · Data auditing and reporting
-
-Audits Excel, CSV, and Parquet datasets for issues such as missing values, invalid types, and anomalies. The source project combines Polars for columnar processing with DuckDB for interactive SQL analysis, and it can turn findings into PDF reports.
-
-[Live demo](https://get-report.vercel.app/) · [Source & architecture](https://github.com/vutikurishanmukha9/GetReport)
-
-### Windocean Clean · Offline Windows storage analysis
-
-See what takes up disk space, identify which applications own those files, and compare scans over time. The desktop app indexes file metadata locally in SQLite and explains how it attributes storage to an application.
-
-[Source & documentation](https://github.com/vutikurishanmukha9/WindOcean) · [Windows releases](https://github.com/vutikurishanmukha9/WindOcean/releases)
-
-### A FILM BY · Offline-first screenwriting
-
-A keyboard-first editor for writing screenplays, navigating scenes, and keeping track of drafts. The Tauri desktop app also supports production revisions, scene-linked shot lists, and call-sheet exports.
-
-[Source & writing guide](https://github.com/vutikurishanmukha9/AFilmBy) · [Windows releases](https://github.com/vutikurishanmukha9/AFilmBy/releases)
+[Explore the source](https://github.com/vutikurishanmukha9/Contextly) · [Install from PyPI](https://pypi.org/project/contextly/)
 
 <details>
-<summary><strong>More projects</strong></summary>
+<summary><strong>See a focused review command</strong></summary>
 
-- **AI & retrieval** · [PromptBuddy](https://github.com/vutikurishanmukha9/PromptBuddy) for authoring prompts and agent skills, [AI Royal Rumble](https://github.com/vutikurishanmukha9/AI-Royal-Rumble) for live debates between language models, [Jarvis](https://github.com/vutikurishanmukha9/Jarvis) for document research, and the [SHL Assessment Recommender](https://github.com/vutikurishanmukha9/SHL-agent).
-- **Full-stack apps** · [HeartOut](https://github.com/vutikurishanmukha9/HeartOut) for anonymous storytelling, [HiHR](https://github.com/vutikurishanmukha9/HI_HR) for recruiting outreach, and [Tasker](https://github.com/vutikurishanmukha9/Tasker) for team task management.
-- **Data & interactive projects** · [Global Unicorn Startup Analysis](https://github.com/vutikurishanmukha9/Global-Unicorn-Startup) in Power BI, [AI Resume Analyzer](https://github.com/vutikurishanmukha9/Resume_App) for matching résumés to job descriptions, [Ele-Visualize](https://github.com/vutikurishanmukha9/Ele-Visualize) for interactive 3D chemistry, and [Multimodal AI System](https://github.com/vutikurishanmukha9/multimodal_ai_project) for image analysis.
+From a repository with Context-Ly initialized, review changes relative to `HEAD` and send the generated context to standard output.
+
+```bash
+contextly pack --diff-base HEAD --task "Review retry logic" --max-prompt-tokens 8000 --stdout
+```
+
+[Read the quickstart and command guide](https://github.com/vutikurishanmukha9/Contextly#quick-start)
 
 </details>
 
+## Other projects
+
+**[GetReport](https://github.com/vutikurishanmukha9/GetReport)** · Audit Excel, CSV, and Parquet data, investigate anomalies with SQL, and export findings as PDFs. The source project uses Polars and DuckDB. [Try the live demo ↗](https://get-report.vercel.app/)
+
+**[Windocean Clean](https://github.com/vutikurishanmukha9/WindOcean)** · See where storage went, which applications own it, and what changed between scans. The Windows app keeps its file index in local SQLite. [Windows releases ↗](https://github.com/vutikurishanmukha9/WindOcean/releases)
+
+**[A FILM BY](https://github.com/vutikurishanmukha9/AFilmBy)** · Write screenplays offline and move from scene outlines to revisions, shot lists, and call sheets in one Tauri desktop app. [Windows releases ↗](https://github.com/vutikurishanmukha9/AFilmBy/releases)
+
+<details>
+<summary><strong>Explore more repositories</strong></summary>
+
+- **AI & retrieval** · [PromptBuddy](https://github.com/vutikurishanmukha9/PromptBuddy) for prompts and agent skills, [AI Royal Rumble](https://github.com/vutikurishanmukha9/AI-Royal-Rumble) for live model debates, [Jarvis](https://github.com/vutikurishanmukha9/Jarvis) for document research, and the [SHL Assessment Recommender](https://github.com/vutikurishanmukha9/SHL-agent).
+- **Full-stack apps** · [HeartOut](https://github.com/vutikurishanmukha9/HeartOut) for anonymous storytelling, [HiHR](https://github.com/vutikurishanmukha9/HI_HR) for recruiting outreach, and [Tasker](https://github.com/vutikurishanmukha9/Tasker) for team task management.
+- **Data & interactive projects** · [Global Unicorn Startup Analysis](https://github.com/vutikurishanmukha9/Global-Unicorn-Startup), [AI Resume Analyzer](https://github.com/vutikurishanmukha9/Resume_App), [Ele-Visualize](https://github.com/vutikurishanmukha9/Ele-Visualize), and [Multimodal AI System](https://github.com/vutikurishanmukha9/multimodal_ai_project).
+
 [Browse all repositories](https://github.com/vutikurishanmukha9?tab=repositories)
 
-## GitHub activity
+</details>
 
-Commits I authored on the default branches of my public repositories over the last 30 days.
+## Build log
 
-[![Rolling 30-day chart of my public GitHub commits by repository](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
+Commits I authored on the default branches of my public repositories. The chart and latest commits refresh together every six hours.
 
-### Selected commits
+<!-- commit-activity:start -->
+[![Rolling 30-day commit chart. 47 commits across 8 public repositories. Top repositories by commit count: GetReport 15, Windocean Clean 9, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
 
-| Project | Change |
-| :-- | :-- |
-| **A FILM BY** · Dec 18 | [Fixed screenplay import and editing issues](https://github.com/vutikurishanmukha9/AFilmBy/commit/e50e4651decf242acd9370008a352852a8acfd08) |
-| **Windocean Clean** · Dec 18 | [Shipped a standalone Windows executable](https://github.com/vutikurishanmukha9/WindOcean/commit/6be9f2f6e69f4d58fa34c67fae0d3cba8950324f) |
-| **BMS-Bot** · Dec 14 | [Added regional movie browsing and improved monitoring](https://github.com/vutikurishanmukha9/BMS-Bot/commit/2fa8c9ed7cc6fbbd21c97ebc6209e0747f31b7aa) |
-| **Jarvis** · Dec 3 | [Added resumable missions and grounded document workflows](https://github.com/vutikurishanmukha9/Jarvis/commit/0c7644d6701d11b4b3768a42cdb317108bb8cf05) |
-| **Context-Ly** · Dec 2 | [Prepared v1.1.2 with focused context and regression tests](https://github.com/vutikurishanmukha9/Contextly/commit/2bf2724bcb043c1e427a7b7289d43a6d74dc18eb) |
-| **GetReport** · Nov 26 | [Upgraded DuckDB SQL Studio and refined workspace controls](https://github.com/vutikurishanmukha9/GetReport/commit/a283df31ae31a22a5d4841a99054b7c4806dc3a9) |
+### Latest commits
 
-[View live contribution history on GitHub](https://github.com/vutikurishanmukha9#js-contribution-activity)
+**18 Dec 2026**
 
-## Toolkit
+- [Refresh profile commit chart automatically](https://github.com/vutikurishanmukha9/vutikurishanmukha9/commit/7cc63afd700fa78a124b2693a192f7713c33a7dc) · vutikurishanmukha9 · `7cc63af`
+- [Revamp profile README with project details and commit activity](https://github.com/vutikurishanmukha9/vutikurishanmukha9/commit/cb2ce8b17594b5afc9e7ca77c312659d1f6af93e) · vutikurishanmukha9 · `cb2ce8b`
+- [Fix screenplay import and editing issues for v0.1.1](https://github.com/vutikurishanmukha9/AFilmBy/commit/e50e4651decf242acd9370008a352852a8acfd08) · A FILM BY · `e50e465`
+- [Verify signed build provenance and harden download inputs](https://github.com/vutikurishanmukha9/WindOcean/commit/13f276d7a4cacd48a0ebe54b259c6581f83b90bc) · Windocean Clean · `13f276d`
+- [Align WPF formatting and macOS bundle build metadata](https://github.com/vutikurishanmukha9/WindOcean/commit/583fa52d85e26b1174cd81f9668cf752cffa3a51) · Windocean Clean · `583fa52`
+- [Fix storage recovery, scan indexing, and desktop packaging regressions](https://github.com/vutikurishanmukha9/WindOcean/commit/eb01fbc9ddcdaa43e12875e925b33611c8d31d3a) · Windocean Clean · `eb01fbc`
+<!-- commit-activity:end -->
 
-- **Backend & data** · Python, FastAPI, PostgreSQL, Redis, Polars, DuckDB
-- **Web & desktop** · TypeScript, React, Tauri, .NET
-- **Analytics & infrastructure** · Power BI, SQL, AWS, Docker, GitHub Actions
+[View contribution history on GitHub](https://github.com/vutikurishanmukha9#js-contribution-activity)
 
-## Experience & research
+## Background
 
-- **Codegnan IT Solutions** · Data Analytics Intern, Jun 2025 – Feb 2026. Built Power BI dashboards and analyzed startup and retail datasets.
-- **EXCELr EdTech** · Cloud Computing Engineering Intern, Dec 2024 – Apr 2025. Worked on AWS infrastructure and container deployment workflows.
-- **Brain O Vision** · Cloud Engineering Intern, Jun – Aug 2024. Provisioned AWS compute and storage and automated maintenance with Python.
+My background is in electronics and communication engineering. I built Power BI dashboards at **Codegnan IT Solutions** and worked on AWS infrastructure and deployment workflows at **EXCELr EdTech** and **Brain O Vision**. [Experience timeline](https://shanmukhworld.netlify.app/#career)
 
-**IEEE EAIC 2025** · First author of [Optimizing Energy Efficiency in Smart Buildings Through IoT-Driven Occupancy Sensing](https://doi.org/10.1109/EAIC66483.2025.11101373), a paper on occupancy-based automation for smart buildings.
+I’m the first author of [Optimizing Energy Efficiency in Smart Buildings Through IoT-Driven Occupancy Sensing](https://doi.org/10.1109/EAIC66483.2025.11101373), published in the IEEE EAIC 2025 proceedings.
 
-**Credentials** · AWS Certified Cloud Practitioner, Oracle AI Foundations Associate, and IBM coursework in Python and SQL.
-
-[Experience timeline](https://shanmukhworld.netlify.app/#career) · [Full credential list](https://shanmukhworld.netlify.app/#certifications)
+- **Toolkit** · Python, FastAPI, PostgreSQL, Redis, Polars, DuckDB, TypeScript, React, Tauri, .NET, Power BI, AWS, Docker, GitHub Actions
+- **Credentials** · AWS Certified Cloud Practitioner, Oracle AI Foundations Associate, and IBM coursework in Python and SQL. [Credential details](https://shanmukhworld.netlify.app/#certifications)
