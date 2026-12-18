@@ -49,9 +49,9 @@ A keyboard-first editor for writing screenplays, navigating scenes, and keeping 
 
 ## GitHub activity
 
-**29 commits across 5 repositories from December 1–18, 2026.** GitHub also showed **1,555 contributions over the preceding year** in the December 18 snapshot.
+Commits I authored on the default branches of my public repositories over the last 30 days.
 
-[![December 1–18 commits by repository. A FILM BY 10, BMS-Bot 7, Windocean Clean 6, Jarvis 4, Context-Ly 2.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
+[![Rolling 30-day chart of my public GitHub commits by repository](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
 
 ### Selected commits
 
