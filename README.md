@@ -53,18 +53,18 @@ contextly pack --diff-base HEAD --task "Review retry logic" --max-prompt-tokens 
 Commits I authored on the default branches of my public repositories. The chart and latest commits refresh together every six hours.
 
 <!-- commit-activity:start -->
-[![Rolling 30-day commit chart. 48 commits across 8 public repositories. Top repositories by commit count: GetReport 15, Windocean Clean 9, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
+[![Rolling 30-day commit chart. 49 commits across 8 public repositories. Top repositories by commit count: GetReport 15, Windocean Clean 9, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
 
 ### Latest commits
 
 **18 Dec 2026**
 
+- [Serve the illustrated profile cover at a new asset path](https://github.com/vutikurishanmukha9/vutikurishanmukha9/commit/3e87950a70aa1772cf64039022a59b1373413854) · vutikurishanmukha9 · `3e87950`
 - [Redesign profile and auto-refresh the latest commit log](https://github.com/vutikurishanmukha9/vutikurishanmukha9/commit/b9fce72d477af76e00f4f007c9a21cba06518d77) · vutikurishanmukha9 · `b9fce72`
 - [Refresh profile commit chart automatically](https://github.com/vutikurishanmukha9/vutikurishanmukha9/commit/7cc63afd700fa78a124b2693a192f7713c33a7dc) · vutikurishanmukha9 · `7cc63af`
 - [Revamp profile README with project details and commit activity](https://github.com/vutikurishanmukha9/vutikurishanmukha9/commit/cb2ce8b17594b5afc9e7ca77c312659d1f6af93e) · vutikurishanmukha9 · `cb2ce8b`
 - [Fix screenplay import and editing issues for v0.1.1](https://github.com/vutikurishanmukha9/AFilmBy/commit/e50e4651decf242acd9370008a352852a8acfd08) · A FILM BY · `e50e465`
 - [Verify signed build provenance and harden download inputs](https://github.com/vutikurishanmukha9/WindOcean/commit/13f276d7a4cacd48a0ebe54b259c6581f83b90bc) · Windocean Clean · `13f276d`
-- [Align WPF formatting and macOS bundle build metadata](https://github.com/vutikurishanmukha9/WindOcean/commit/583fa52d85e26b1174cd81f9668cf752cffa3a51) · Windocean Clean · `583fa52`
 <!-- commit-activity:end -->
 
 [View contribution history on GitHub](https://github.com/vutikurishanmukha9#js-contribution-activity)
