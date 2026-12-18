@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="223" viewBox="0 0 680 223">
+  <title>December 2026 commits through December 18</title>
+  <desc>29 commits across 5 repositories. A FILM BY 10, BMS-Bot 7, Windocean Clean 6, Jarvis 4, Context-Ly 2.</desc>
+  <defs>
+    <linearGradient id="card" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#121726"/>
+      <stop offset="1" stop-color="#211A32"/>
+    </linearGradient>
+    <linearGradient id="bar-fill">
+      <stop stop-color="#78BEDF"/>
+      <stop offset="1" stop-color="#BB9CF4"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .bar {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: settle 1s ease-out both;
+      }
+    }
+    @keyframes settle {
+      from { transform: scaleX(.78); opacity: .65; }
+      to { transform: scaleX(1); opacity: 1; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="679" height="222" rx="14" fill="url(#card)" stroke="#656481"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="26" y="36" font-size="21" font-weight="650" fill="#F4F5FF">December 2026 commits</text>
+    <text x="653" y="36" font-size="17" text-anchor="end" fill="#C4C8E1">Dec 1–18</text>
+  </g>
+  <path d="M26 49H654" stroke="#434661"/>
+  <g font-family="system-ui, sans-serif" font-size="19" fill="#DEE2F4">
+    <text x="26" y="76">A FILM BY</text>
+    <rect x="236" y="64" width="390" height="13" rx="6.5" fill="#30354F"/>
+    <rect class="bar" x="236" y="64" width="390" height="13" rx="6.5" fill="url(#bar-fill)"/>
+    <text x="653" y="76" text-anchor="end" fill="#F4F5FF">10</text>
+    <text x="26" y="105">BMS-Bot</text>
+    <rect x="236" y="93" width="390" height="13" rx="6.5" fill="#30354F"/>
+    <rect class="bar" x="236" y="93" width="273" height="13" rx="6.5" fill="url(#bar-fill)"/>
+    <text x="653" y="105" text-anchor="end" fill="#F4F5FF">7</text>
+    <text x="26" y="134">Windocean Clean</text>
+    <rect x="236" y="122" width="390" height="13" rx="6.5" fill="#30354F"/>
+    <rect class="bar" x="236" y="122" width="234" height="13" rx="6.5" fill="url(#bar-fill)"/>
+    <text x="653" y="134" text-anchor="end" fill="#F4F5FF">6</text>
+    <text x="26" y="163">Jarvis</text>
+    <rect x="236" y="151" width="390" height="13" rx="6.5" fill="#30354F"/>
+    <rect class="bar" x="236" y="151" width="156" height="13" rx="6.5" fill="url(#bar-fill)"/>
+    <text x="653" y="163" text-anchor="end" fill="#F4F5FF">4</text>
+    <text x="26" y="192">Context-Ly</text>
+    <rect x="236" y="180" width="390" height="13" rx="6.5" fill="#30354F"/>
+    <rect class="bar" x="236" y="180" width="78" height="13" rx="6.5" fill="url(#bar-fill)"/>
+    <text x="653" y="192" text-anchor="end" fill="#F4F5FF">2</text>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="168" viewBox="0 0 1200 168" fill="none">
+  <style>
+    .signal { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: travel 3.8s .25s linear both; }
+    }
+    @keyframes travel {
+      0% { stroke-dashoffset: 85; opacity: 0; }
+      12% { opacity: .82; }
+      86% { opacity: .82; }
+      100% { stroke-dashoffset: -1000; opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="168" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101522"/>
+      <stop offset=".55" stop-color="#18172C"/>
+      <stop offset="1" stop-color="#211A32"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="50" y1="90" x2="1150" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72CCE8"/>
+      <stop offset=".52" stop-color="#8C9EFA"/>
+      <stop offset="1" stop-color="#CE9DEA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(795 70) scale(450 145)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8471EE" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#8471EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r=".85" fill="#D9D8F3" opacity=".17"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="168" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path d="M0 0H1200V168H0z" fill="url(#background)"/>
+    <path d="M0 0H1200V168H0z" fill="url(#glow)"/>
+    <path d="M0 0H1200V168H0z" fill="url(#dots)"/>
+
+    <g stroke="#B3AFF7" stroke-width="1" opacity=".26">
+      <path d="M0 126H167c9 0 15-4 21-10l44-44c6-6 12-10 21-10h137c10 0 15-4 23-12l38-38c6-6 12-10 21-10h177"/>
+      <path d="M0 146H250c12 0 17-5 23-11l35-35c7-7 13-9 23-9h132"/>
+      <path d="M1200 26H1006c-9 0-15 4-22 11l-38 38c-7 7-13 11-23 11h-75"/>
+      <path d="M1200 145H981c-9 0-16-4-23-11l-25-25c-7-7-14-10-24-10H708c-9 0-16 3-23 10l-48 48c-7 7-13 10-23 10H463"/>
+      <path d="M680 0v32m117 105v31M339 0v38m736 92v38"/>
+    </g>
+
+    <g stroke="url(#trace)" stroke-linecap="round">
+      <path d="M47 100h91c9 0 16-3 23-10l36-36c6-6 13-10 22-10h182c9 0 16 4 23 11l44 44c7 7 13 10 23 10h80c9 0 16-3 23-10l53-53c7-7 14-10 24-10h156c9 0 15 3 22 10l38 38c7 7 14 10 24 10h163" stroke-width="2.3" opacity=".9"/>
+      <path d="M101 65h74m75 0h127c9 0 15 3 22 10l44 44c6 6 14 10 23 10h42m23 0h56c9 0 17-4 24-11l51-51c7-7 14-10 24-10h50m58 0h22c9 0 15 3 22 10l37 37c7 7 14 10 24 10h224" stroke-width="1.5" opacity=".58"/>
+      <path d="M75 118h76c10 0 17-3 24-10l38-38m780 2h143M304 22h83m346 114h125" stroke-width="1.5" opacity=".47"/>
+      <path d="M562 109H491c-10 0-16-3-23-10l-17-17m376-46H716m206 58h82" stroke-width="3" opacity=".85"/>
+    </g>
+
+    <path class="signal" d="M47 100h91c9 0 16-3 23-10l36-36c6-6 13-10 22-10h182c9 0 16 4 23 11l44 44c7 7 13 10 23 10h80c9 0 16-3 23-10l53-53c7-7 14-10 24-10h156c9 0 15 3 22 10l38 38c7 7 14 10 24 10h163" pathLength="1000" opacity="0"
+          stroke="#DFF1FF" stroke-width="3" stroke-linecap="round" stroke-dasharray="76 1000"/>
+
+    <g fill="#15182A" stroke-width="2">
+      <circle cx="47" cy="100" r="4" stroke="#80D4EA"/>
+      <circle cx="250" cy="65" r="4" stroke="#86B9F2"/>
+      <circle cx="377" cy="65" r="4" stroke="#92ACF7"/>
+      <circle cx="531" cy="129" r="4" stroke="#9F9FFA"/>
+      <circle cx="716" cy="36" r="5" stroke="#C3B2FF"/>
+      <circle cx="827" cy="36" r="4" stroke="#BBA0F3"/>
+      <circle cx="858" cy="136" r="4" stroke="#BDA5EF"/>
+      <circle cx="1074" cy="94" r="5" stroke="#DCACF3"/>
+      <circle cx="1136" cy="72" r="4" stroke="#DCACF3"/>
+    </g>
+
+    <g fill="#D3E8FF">
+      <circle cx="310" cy="44" r="2.5"/>
+      <circle cx="562" cy="109" r="2.5"/>
+      <circle cx="716" cy="36" r="2"/>
+      <circle cx="1004" cy="94" r="2.5"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="167" rx="15.5" stroke="#8E90B4" stroke-opacity=".32"/>
+</svg>
