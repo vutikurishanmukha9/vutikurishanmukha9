@@ -53,21 +53,21 @@ contextly pack --diff-base HEAD --task "Review retry logic" --max-prompt-tokens 
 Commits I authored on the default branches of my public repositories. The chart and latest commits refresh together every six hours.
 
 <!-- commit-activity:start -->
-[![Rolling 30-day commit chart. 59 commits across 8 public repositories. Top repositories by commit count: GetReport 18, Windocean Clean 16, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
+[![Rolling 30-day commit chart. 63 commits across 8 public repositories. Top repositories by commit count: GetReport 22, Windocean Clean 16, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
 
 ### Latest commits
 
 **20 Dec 2026**
 
+- [Merge pull request #1 from vutikurishanmukha9/ci/github-quality-and-bots](https://github.com/vutikurishanmukha9/GetReport/commit/5283a2ccfb7a40e1c4ec563cabfc85a78cdffd2b) · GetReport · `5283a2c`
+- [test: match the Approve All pending-count badge](https://github.com/vutikurishanmukha9/GetReport/commit/20969f338e008a8d1ac8a33a1db4d4e53e5d0e2d) · GetReport · `20969f3`
+- [ci: add quality checks, provenance, and repository bots](https://github.com/vutikurishanmukha9/GetReport/commit/c9a382eec492b0725626afc4bf74e8652903e84a) · GetReport · `c9a382e`
+- [feat: refine BI studio, workspace styling, and browser E2E smoke CI](https://github.com/vutikurishanmukha9/GetReport/commit/f57b6037e13aea8e97dda7d13848853a3eee89dd) · GetReport · `f57b603`
 - [feat: upgrade frontend UI/typography, sliding tabs, and backend data pipelines](https://github.com/vutikurishanmukha9/GetReport/commit/ad69955261ba90f04b99b729219fc65fedebe983) · GetReport · `ad69955`
 
 **19 Dec 2026**
 
 - [Publish v0.2.3 as an unsigned Windows release](https://github.com/vutikurishanmukha9/WindOcean/commit/1d3e7121f550a45d91fa23e73f913ae2d73b0d8e) · Windocean Clean · `1d3e712`
-- [Fix Windows CI whitespace in release update tests](https://github.com/vutikurishanmukha9/WindOcean/commit/126eb94058b2c11f98a95cbd6ceb519208100ff8) · Windocean Clean · `126eb94`
-- [Revert "Prepare Windocean Clean v0.2.3"](https://github.com/vutikurishanmukha9/WindOcean/commit/4ef57130f1e2ec49bb2d6cc1fdf902794f3558d8) · Windocean Clean · `4ef5713`
-- [Prepare Windocean Clean v0.2.3](https://github.com/vutikurishanmukha9/WindOcean/commit/cf920646044a2f2cd5c72cd370fad20fc7a2ec3b) · Windocean Clean · `cf92064`
-- [Improve Windows storage dashboard and add update notices](https://github.com/vutikurishanmukha9/WindOcean/commit/5e267573d7c17136be7e3fbbe2863a738ff54fbb) · Windocean Clean · `5e26757`
 <!-- commit-activity:end -->
 
 [View contribution history on GitHub](https://github.com/vutikurishanmukha9#js-contribution-activity)
