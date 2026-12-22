@@ -53,9 +53,14 @@ contextly pack --diff-base HEAD --task "Review retry logic" --max-prompt-tokens 
 Commits I authored on the default branches of my public repositories. The chart and latest commits refresh together every six hours.
 
 <!-- commit-activity:start -->
-[![Rolling 30-day commit chart. 70 commits across 8 public repositories. Top repositories by commit count: GetReport 29, Windocean Clean 16, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
+[![Rolling 30-day commit chart. 72 commits across 8 public repositories. Top repositories by commit count: GetReport 31, Windocean Clean 16, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
 
 ### Latest commits
+
+**22 Dec 2026**
+
+- [Merge pull request #11 from vutikurishanmukha9/feat/compact-workspace-ui-updates](https://github.com/vutikurishanmukha9/GetReport/commit/2f74ba8f95f16b5202594f33584f593de005d0e6) · GetReport · `2f74ba8`
+- [Improve audit reports, SQL suggestions, and workspace experience](https://github.com/vutikurishanmukha9/GetReport/commit/f5d2b2d8a6b59d3e252ac2e4ee95c636c2d371ed) · GetReport · `f5d2b2d`
 
 **21 Dec 2026**
 
@@ -63,8 +68,6 @@ Commits I authored on the default branches of my public repositories. The chart 
 - [Merge pull request #6 from vutikurishanmukha9/dependabot/npm&#95;and&#95;yarn/Frontend/javascript-minor-and-patch-1711710d31](https://github.com/vutikurishanmukha9/GetReport/commit/ff67f771fa247976377a70866bffad8d3940054e) · GetReport · `ff67f77`
 - [Merge pull request #7 from vutikurishanmukha9/dependabot/npm&#95;and&#95;yarn/Frontend/tailwind-merge-3.7.3](https://github.com/vutikurishanmukha9/GetReport/commit/83b496b9030a7fa25a74f2226901bec79d7d8a1a) · GetReport · `83b496b`
 - [Merge pull request #3 from vutikurishanmukha9/dependabot/github&#95;actions/actions/checkout-7](https://github.com/vutikurishanmukha9/GetReport/commit/12dc4078ad80834e5243c513817729de3c09002e) · GetReport · `12dc407`
-- [Merge pull request #4 from vutikurishanmukha9/dependabot/github&#95;actions/docker/build-push-action-7](https://github.com/vutikurishanmukha9/GetReport/commit/32745e577e7aaf1b42b6624b774414b33983857e) · GetReport · `32745e5`
-- [Merge pull request #2 from vutikurishanmukha9/dependabot/github&#95;actions/actions/upload-artifact-7](https://github.com/vutikurishanmukha9/GetReport/commit/30efeb138fc0627f333d3af41ddbb8763441ace6) · GetReport · `30efeb1`
 <!-- commit-activity:end -->
 
 [View contribution history on GitHub](https://github.com/vutikurishanmukha9#js-contribution-activity)
