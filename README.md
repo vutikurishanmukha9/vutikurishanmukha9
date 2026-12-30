@@ -53,24 +53,21 @@ contextly pack --diff-base HEAD --task "Review retry logic" --max-prompt-tokens 
 Commits I authored on the default branches of my public repositories. The chart and latest commits refresh together every six hours.
 
 <!-- commit-activity:start -->
-[![Rolling 30-day commit chart. 56 commits across 8 public repositories. Top repositories by commit count: GetReport 16, Windocean Clean 14, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
+[![Rolling 30-day commit chart. 59 commits across 8 public repositories. Top repositories by commit count: Windocean Clean 17, GetReport 16, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
 
 ### Latest commits
+
+**30 Dec 2026**
+
+- [Fix WindOcean audit findings and harden Store packaging](https://github.com/vutikurishanmukha9/WindOcean/commit/3c13b4e73aae0a7816bd84835cc96f4f8dd95663) · Windocean Clean · `3c13b4e`
+- [Update WindOcean Clean desktop app and Store integration](https://github.com/vutikurishanmukha9/WindOcean/commit/404a570aa8a2c1199270934372975070b90ffa74) · Windocean Clean · `404a570`
+- [docs: refresh Microsoft Store listing and Windows update notes](https://github.com/vutikurishanmukha9/WindOcean/commit/395af1c7e9b26e90f8698c809315b88a441bdddc) · Windocean Clean · `395af1c`
 
 **27 Dec 2026**
 
 - [Document the Microsoft Store release](https://github.com/vutikurishanmukha9/WindOcean/commit/e8262e51b6977a250128be207f3ae69e346490d9) · Windocean Clean · `e8262e5`
 - [Mention WindOcean Clean Store launch in portfolio hero](https://github.com/vutikurishanmukha9/shanmukh_portfolio/commit/605cc0425e19e7127c6e884ba915916a745697c2) · shanmukh&#95;portfolio · `605cc04`
 - [Highlight WindOcean Clean Microsoft Store release](https://github.com/vutikurishanmukha9/shanmukh_portfolio/commit/1a294c4631fb257c99f07692231b89e43180a724) · shanmukh&#95;portfolio · `1a294c4`
-
-**22 Dec 2026**
-
-- [Merge pull request #11 from vutikurishanmukha9/feat/compact-workspace-ui-updates](https://github.com/vutikurishanmukha9/GetReport/commit/2f74ba8f95f16b5202594f33584f593de005d0e6) · GetReport · `2f74ba8`
-- [Improve audit reports, SQL suggestions, and workspace experience](https://github.com/vutikurishanmukha9/GetReport/commit/f5d2b2d8a6b59d3e252ac2e4ee95c636c2d371ed) · GetReport · `f5d2b2d`
-
-**21 Dec 2026**
-
-- [Merge pull request #9 from vutikurishanmukha9/dependabot/pip/Backend/python-minor-and-patch-6f2f4ba047](https://github.com/vutikurishanmukha9/GetReport/commit/794ecdcc5f3f00eb43dac2a72d28b1a055b636f0) · GetReport · `794ecdc`
 <!-- commit-activity:end -->
 
 [View contribution history on GitHub](https://github.com/vutikurishanmukha9#js-contribution-activity)
