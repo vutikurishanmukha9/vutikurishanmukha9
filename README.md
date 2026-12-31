@@ -53,21 +53,21 @@ contextly pack --diff-base HEAD --task "Review retry logic" --max-prompt-tokens 
 Commits I authored on the default branches of my public repositories. The chart and latest commits refresh together every six hours.
 
 <!-- commit-activity:start -->
-[![Rolling 30-day commit chart. 59 commits across 8 public repositories. Top repositories by commit count: Windocean Clean 17, GetReport 16, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
+[![Rolling 30-day commit chart. 63 commits across 9 public repositories. Top repositories by commit count: Windocean Clean 17, GetReport 16, A FILM BY 8, BMS-Bot 6, Jarvis 4.](commit-activity.svg)](https://github.com/vutikurishanmukha9#js-contribution-activity)
 
 ### Latest commits
+
+**31 Dec 2026**
+
+- [Configure clean Vercel deployment and tidy project layout](https://github.com/vutikurishanmukha9/MoonDevs/commit/7ba67853f83764804336378caa00931e115414d4) · MoonDevs · `7ba6785`
+- [Echo the record grooves in the lower-left corner](https://github.com/vutikurishanmukha9/MoonDevs/commit/758193a570e8f16bdc9feb0909f1804f86e08900) · MoonDevs · `758193a`
+- [Bring the studio palette into the submission panel](https://github.com/vutikurishanmukha9/MoonDevs/commit/faaf72022d4e822e08423481db35fd4dd57697ab) · MoonDevs · `faaf720`
+- [Complete the Studio Screen local submission flow](https://github.com/vutikurishanmukha9/MoonDevs/commit/18803accb6203efba4be7bba11c9a0548dae86a4) · MoonDevs · `18803ac`
 
 **30 Dec 2026**
 
 - [Fix WindOcean audit findings and harden Store packaging](https://github.com/vutikurishanmukha9/WindOcean/commit/3c13b4e73aae0a7816bd84835cc96f4f8dd95663) · Windocean Clean · `3c13b4e`
 - [Update WindOcean Clean desktop app and Store integration](https://github.com/vutikurishanmukha9/WindOcean/commit/404a570aa8a2c1199270934372975070b90ffa74) · Windocean Clean · `404a570`
-- [docs: refresh Microsoft Store listing and Windows update notes](https://github.com/vutikurishanmukha9/WindOcean/commit/395af1c7e9b26e90f8698c809315b88a441bdddc) · Windocean Clean · `395af1c`
-
-**27 Dec 2026**
-
-- [Document the Microsoft Store release](https://github.com/vutikurishanmukha9/WindOcean/commit/e8262e51b6977a250128be207f3ae69e346490d9) · Windocean Clean · `e8262e5`
-- [Mention WindOcean Clean Store launch in portfolio hero](https://github.com/vutikurishanmukha9/shanmukh_portfolio/commit/605cc0425e19e7127c6e884ba915916a745697c2) · shanmukh&#95;portfolio · `605cc04`
-- [Highlight WindOcean Clean Microsoft Store release](https://github.com/vutikurishanmukha9/shanmukh_portfolio/commit/1a294c4631fb257c99f07692231b89e43180a724) · shanmukh&#95;portfolio · `1a294c4`
 <!-- commit-activity:end -->
 
 [View contribution history on GitHub](https://github.com/vutikurishanmukha9#js-contribution-activity)
